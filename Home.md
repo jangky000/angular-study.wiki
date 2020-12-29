@@ -1,1 +1,11 @@
-Welcome to the angular2-basic wiki!
+## Angular2+ 스터디
+
+|월|화|수|목|금|
+|-|-|-|-|-|
+|[29](day1)|30|31|||
+
+## day1
+...
+
+## day2
+...
