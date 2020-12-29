@@ -8,7 +8,11 @@
 
 - [컴포넌트: 데이터바인딩](https://github.com/jangky000/angular2-basic/issues/2)
 
-- [서비스]()
+- [모듈: 모듈화 방법론 & 라우터 모듈](https://github.com/jangky000/angular2-basic/issues/3)
+
+- [서비스: Injector, Provider](https://github.com/jangky000/angular2-basic/issues/4)
+
+- [생성 주기](https://github.com/jangky000/angular2-basic/issues/5)
 
 ## 추가 공부 정리
 
