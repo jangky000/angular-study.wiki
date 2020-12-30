@@ -19,4 +19,5 @@
 - [생성 주기](https://github.com/jangky000/angular2-basic/issues/5)
 
 ## day3
-...
+
+- [nomad blockchain typescript 공부](https://github.com/jangky000/typescript-basic/issues/2)
