@@ -29,6 +29,8 @@
 
 - [Why Angular?]()
 
+- [컴포넌트와 서비스](https://velog.io/@jangky000/Angular-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EC%99%80-%EC%84%9C%EB%B9%84%EC%8A%A4)
+
 - [rxjs]()
 
 - [데이터 상태 관리]()
