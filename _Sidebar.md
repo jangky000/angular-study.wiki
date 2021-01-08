@@ -14,7 +14,9 @@
 
 - [생성 주기](https://github.com/jangky000/angular2-basic/issues/5)
 
-- [공식 문서: 시작하기 정리](https://github.com/jangky000/angular2-basic/issues/6)
+## Angular 공식 문서 정리
+
+- [시작하기](https://github.com/jangky000/angular2-basic/issues/6)
 
 ## 추가 공부 정리
 
