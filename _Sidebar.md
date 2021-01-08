@@ -18,6 +18,15 @@
 
 - [시작하기](https://github.com/jangky000/angular2-basic/issues/6)
 
+- [공식 문서: 시작하기 정리](https://github.com/jangky000/angular2-basic/issues/6)
+
+- [공식 문서: 네비게이션](https://github.com/jangky000/angular-basic/issues/7)
+
+- [공식 문서: 데이터 다루기](https://github.com/jangky000/angular-basic/issues/8)
+
+- [공식 문서: 폼으로 입력 받기](https://github.com/jangky000/angular-basic/issues/9)
+
+
 ## 추가 공부 정리
 
 - [Why Angular?]()
