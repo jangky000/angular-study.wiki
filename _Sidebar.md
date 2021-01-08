@@ -12,7 +12,7 @@
 
 - [서비스: Injector, Provider](https://github.com/jangky000/angular2-basic/issues/4)
 
-- [생성 주기](https://github.com/jangky000/angular2-basic/issues/5)
+- [생명 주기](https://github.com/jangky000/angular2-basic/issues/5)
 
 ## Angular 공식 문서 정리
 
