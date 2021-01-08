@@ -21,3 +21,7 @@
 ## day3
 
 - [nomad blockchain typescript 공부](https://github.com/jangky000/typescript-basic/issues/2)
+
+## day4
+
+- [공식 문서: 시작하기 정리](https://github.com/jangky000/angular2-basic/issues/6)
