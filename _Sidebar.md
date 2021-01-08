@@ -25,7 +25,7 @@
 - [폼으로 입력 받기](https://github.com/jangky000/angular-basic/issues/9)
 
 
-## 추가 공부 정리
+## 개념 정리
 
 - [Why Angular?]()
 
