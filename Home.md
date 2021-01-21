@@ -34,3 +34,7 @@
 - [공식 문서: 데이터 다루기](https://github.com/jangky000/angular-basic/issues/8)
 
 - [공식 문서: 폼으로 입력 받기](https://github.com/jangky000/angular-basic/issues/9)
+
+## day5
+
+- [타입스크립트 공식 문서 정리](https://github.com/jangky000/typescript-basic/wiki)
